@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/Vd_7QAnK)
 # 프로젝트 디렉토리 초기 구성 지시서
 
 이 문서는 AI CLI가 아래와 같은 프로젝트 디렉토리 구조를 **정확히 생성**하도록 하기 위한 지시서이다.
