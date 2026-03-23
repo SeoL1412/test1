@@ -1,0 +1,3 @@
+role: system
+instruction: |
+  Define the high-level behavior of the agent here.
